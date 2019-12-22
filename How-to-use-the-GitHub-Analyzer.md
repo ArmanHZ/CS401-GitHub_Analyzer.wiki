@@ -18,3 +18,6 @@ Ex: "./git_data_collector -fe .c .java" the created text file will only contain 
 * -fct: creates a .csv file using final_dump.txt in which the csv file contains files which are changed together in a commit such that, in that commit more than two files were committed. **Must be used alone and after the final_dump.txt file has been created**
 
 **_Please note that the last three commands are used by our visualization tool and for that reason it may not make sense to use it outside of the visualization tool._**
+
+## GitHubDataVisualizer  
+__TODO__
